@@ -26,6 +26,7 @@ Note: The bootloader read via Ichi (BL.UF2) contains the X record. Therefore, th
 
 The stock firmware stores calibration data at address 0x10000 in the SPI flash, with a length of 400 bytes. 
 
-Calibration Data is unique to each unit. Once lost, it is virtually impossible to recover.
+> [!CAUTION]
+> Calibration data is unique to each unit. Once lost, it is virtually impossible to recover.
 
 See also [here](./Tinkering-with-Data-Storage#extraction-and-recovery-of-calibration-data).
