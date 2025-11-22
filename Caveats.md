@@ -13,6 +13,12 @@ Therefore, it is wise to keep the X record intact for each unit.
 
 Note: The bootloader read via Ichi (BL.UF2) contains the X record. Therefore, the backed-up bootloader can only be applied to this specific device. Alternatively, after removing the last 256 bytes (X record), it can be applied to other devices.
 
+> [!NOTE]
+> The stock bootloaders in the `archive` folder of this repository have had the X record stripped.
+
+> [!NOTE]
+> The [Moto](https://github.com/muzkr/moto) bootloader does not overwrite the X record.
+
 ## The Calibration Data
 
 > [!TIP]
