@@ -22,7 +22,7 @@ The following command examples are executed on Linux using the UF2 tool uf2conv.
 Convert the SPI flash data file DATA.UF2 to binary format:
 
 ```
-$ python utils/uf2conv.py -c -o spi_flash.bin /media/user1/MOTO/DATA.UF2 
+$ python utils/uf2conv.py -c -o spi_flash.bin /media/user1/ICHI/DATA.UF2 
 --- UF2 File Header Info ---
 All block flag values consistent, 0x0000
 ----------------------------
@@ -47,7 +47,7 @@ Converted to uf2, output size: 1024, start address: 0x10000
 Wrote 1024 bytes to calib.uf2
 ```
 
-When calibration data needs to be restored, simply copy the `calib.uf2` file to the MOTO drive.
+When calibration data needs to be restored, simply copy the `calib.uf2` file to the ICHI drive.
 
 
 ## LittleFS and Web Integration
