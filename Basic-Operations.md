@@ -1,6 +1,7 @@
 
 Install Ichi as regulat firmware onto the radio. 
 
+Ichi releases provide program files in different formats. Select the appropriate file format based on your radio's current bootloader and your flashing tool.
 
 ![](./images/ichi_logo.png)
 
