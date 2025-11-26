@@ -1,7 +1,7 @@
 
 ## The "X" Record (0x08002700 - 0x08002800)
 
-Thanks to @Tunas1337 and @armel for providing the information!
+Thanks to [@Tunas1337](https://github.com/Tunas1337) and [@armel](https://github.com/armel) for providing the information!
 
 The final page (256 bytes, 0x08002700-0x08002800) of the bootloader region stores some data, which I'll temporarily refer to as the X record. 
 It appears that the X record is specific (unique) to each unit.
